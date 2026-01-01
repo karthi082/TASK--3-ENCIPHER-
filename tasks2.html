@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JS Tasks</title>
+</head>
+<body>
+
+<script>
+
+// Task 1
+let u = prompt("Username");
+u = u.trim();
+u = u.toLowerCase();
+alert(u);
+
+// Task 2
+let e = prompt("Email");
+if (e.indexOf("@") != -1 && e.indexOf(".") != -1)
+  alert("Valid");
+else
+  alert("Invalid");
+
+// Task 3
+let s = prompt("Sentence");
+alert(s.replaceAll(" ","").length);
+
+// Task 4
+let p = prompt("Paragraph");
+alert(p.split(" ").length);
+
+// Task 5
+let t = prompt("String");
+alert(t[0] + " " + t[t.length-1]);
+
+// Task 6
+let a = prompt("Sentence");
+let b = prompt("Replace word");
+let c = prompt("New word");
+alert(a.replace(b,c));
+
+// Task 7
+let x = prompt("Text");
+if(x.length<5 || x.length>20)
+  alert("Error");
+else
+  alert("OK");
+
+// Task 8
+let st = prompt("String");
+let cnt = 0;
+for(let i=0;i<st.length;i++)
+  if(st[i]>='A' && st[i]<='Z') cnt++;
+alert(cnt);
+
+// Task 9
+let sp = prompt("String");
+alert(sp.replace(/[^a-zA-Z0-9 ]/g,""));
+
+// Task 10
+let q = prompt("String");
+let s1 = prompt("Start word");
+let s2 = prompt("End word");
+alert(q.startsWith(s1) && q.endsWith(s2));
+
+// Task 11
+let w = prompt("Sentence").split(" ");
+let lg = "";
+for(let i=0;i<w.length;i++)
+  if(w[i].length>lg.length) lg=w[i];
+alert(lg);
+
+// Task 12
+let tc = prompt("Sentence").split(" ");
+let r = "";
+for(let i=0;i<tc.length;i++)
+  r += tc[i][0].toUpperCase()+tc[i].slice(1)+" ";
+alert(r);
+
+// Task 13
+let m = prompt("Mobile");
+alert("****"+m.slice(-4));
+
+// Task 14
+let rs = prompt("String");
+let out="";
+for(let i=0;i<rs.length;i++)
+  if(rs.indexOf(rs[i])!=rs.lastIndexOf(rs[i]) && !out.includes(rs[i]))
+    out+=rs[i]+" ";
+alert(out);
+
+// Task 15
+let vs = prompt("String");
+let v=0,c1=0;
+for(let i=0;i<vs.length;i++)
+  if("aeiouAEIOU".includes(vs[i])) v++;
+  else if(vs[i]>='a'&&vs[i]<='z'||vs[i]>='A'&&vs[i]<='Z') c1++;
+alert(v+" "+c1);
+
+// Task 16
+let d = prompt("Sentence").split(" ");
+let o="";
+for(let i=0;i<d.length;i++)
+  if(!o.includes(d[i])) o+=d[i]+" ";
+alert(o);
+
+// Task 17
+let a1 = prompt("String 1").split("").sort().join("");
+let a2 = prompt("String 2").split("").sort().join("");
+alert(a1==a2);
+
+// Task 18
+let c2 = prompt("Text 1").trim();
+let c3 = prompt("Text 2").trim();
+alert(c2==c3);
+
+// Task 19
+let mx = prompt("Mixed");
+let n="";
+for(let i=0;i<mx.length;i++)
+  if(mx[i]>='0'&&mx[i]<='9') n+=mx[i];
+alert(n);
+
+// Task 20
+let ps = prompt("Password");
+alert(ps.length>=8 && /[A-Z]/.test(ps) && /[0-9]/.test(ps));
+
+</script>
+
+</body>
+</html>
